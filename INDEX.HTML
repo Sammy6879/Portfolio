@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sammy Kibet | Senior Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #0f172a; color: #f1f5f9; scroll-behavior: smooth; }
+
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #020617, #1e293b);
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    header h1 { font-size: 3rem; }
+    header p { margin-top: 10px; color: #38bdf8; font-size: 1.2rem; }
+
+    nav { margin-top: 20px; }
+    nav a { margin: 0 15px; color: #f1f5f9; text-decoration: none; }
+    nav a:hover { color: #38bdf8; }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+      animation: fadeUp 1s ease;
+    }
+
+    h2 { text-align: center; margin-bottom: 30px; }
+
+    .grid {
+      display: grid;
+      gap: 25px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 22px;
+      background: #38bdf8;
+      color: #020617;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn:hover { background: #0ea5e9; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sammy Kibet</h1>
+  <p>ICT Student | Developer | AI & Data Specialist</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am an ICT student at the University of Nairobi with strong experience in web development and data-focused tasks. I specialize in building modern web interfaces and contributing to AI/data projects that require precision, efficiency, and problem-solving. I am focused on delivering high-quality solutions and continuously improving my technical expertise.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Core Skills</h2>
+  <div class="grid">
+    <div class="card">HTML, CSS, JavaScript</div>
+    <div class="card">Data Annotation & AI Training</div>
+    <div class="card">Web Development</div>
+    <div class="card">Internet Research</div>
+    <div class="card">Excel & Data Handling</div>
+    <div class="card">Problem Solving</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Hospital Website</h3>
+      <p>Developed a responsive and structured website using HTML & CSS.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Web Practice Projects</h3>
+      <p>Collection of UI-focused websites improving responsiveness and design.</p>
+      <a href="#" class="btn">View Projects</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Collection Work</h3>
+      <p>Handled structured data tasks with strong focus on accuracy and consistency.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: sammykibet66@gmail.com</p>
+    <p>Phone: +254 113 665608</p>
+    <a href="Sammy_Kibet_CV.pdf" class="btn" download>Download CV</a>
+    <br><br>
+    <a href="https://github.com/yourusername" class="btn" target="_blank">View GitHub</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sammy Kibet | Built with passion</p>
+</footer>
+
+</body>
+</html>
